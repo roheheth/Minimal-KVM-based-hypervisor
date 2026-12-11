@@ -1,0 +1,12 @@
+# Compiled binaries
+boot_kernel
+boot_kerel
+hypervisor
+*.o
+
+# Duplicate typo file
+boot_kernwl.c
+
+# Generated initramfs build artifacts
+initramfs.cpio.gz
+initramfs_root/
